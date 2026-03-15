@@ -19,12 +19,12 @@ https://pl.aliexpress.com/item/1005006742102516.html
 
 | <b>CP2101</b> | <b>WT32-ETH01</b> |
 |---------------|-------------------|
-|      3V3      |       3V3         |
+|      3V3      |        -          |
 |      DTR      |        -          |
 |      RXI      |   TX0 (GPIO_0)    |
 |      TXD      |   RX0 (GPIO_3)    |
 |      GND      |       GND         |
-|      +5V      |        -          |
+|      +5V      |       5V          |
 
 
 Connect also (on WT32-ETH01 only from-to):
